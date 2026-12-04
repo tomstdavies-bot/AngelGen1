@@ -30,7 +30,7 @@ public final class CharmListener implements Listener {
 
     /** F = ability 1, Shift+F = ability 2. Only when a charm is already in the OFFHAND. */
     @EventHandler(priority = EventPriority.HIGH)
-    public void onSwap(PlayerSwapHandItemEvent e) {
+    public void onSwap(PlayerSwapHandItemsEvent e) {
         Player p = e.getPlayer();
         Charm c = pl.charmOf(p.getInventory().getItemInOffHand());
         if (c == null) return; // no charm equipped: normal F swap (this is also how you equip: hold it, press F)
